@@ -1,5 +1,7 @@
 # 📊 Sales Analysis Dashboard
 
+# Author : Sujal Mandal
+
 > **A comprehensive data analysis project demonstrating SQL and Excel skills for business intelligence**
 
 ## 🎯 Project Overview
@@ -158,3 +160,4 @@ This project is open source and available under the [MIT License](LICENSE).
 ⭐ **Star this repository if you found it helpful!**
 
 *Built with ❤️ to demonstrate data analysis skills and help others learn*
+
