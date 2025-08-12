@@ -1,0 +1,69 @@
+# Data Analysis Dashboard - Git Ignore
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+
+# Excel files
+*.xls
+*.xlsb
+*.xlsm
+~$*.xlsx
+~$*.xls
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and outputs
+*.log
+*.out
+*.tmp
+
+# Python (if you add Python scripts later)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# Personal and sensitive data
+personal_data.csv
+sensitive_data/
+*.key
+*.pem
+*.p12
+
+# Backup and temporary files
+*.bak
+*_backup.csv
+temp/
+tmp/
+*.tmp
+
+# Cache and build files
+.cache/
+build/
+dist/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/

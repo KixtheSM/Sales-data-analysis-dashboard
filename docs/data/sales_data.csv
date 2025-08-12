@@ -1,0 +1,51 @@
+OrderID,CustomerID,CustomerName,ProductID,ProductName,Category,SubCategory,OrderDate,ShipDate,Sales,Quantity,Discount,Profit,Region,Country,City,State
+1001,C001,John Smith,P001,Laptop,Electronics,Computers,2023-01-15,2023-01-18,1299.99,1,0.05,194.99,North,USA,New York,NY
+1002,C002,Sarah Johnson,P002,Smartphone,Electronics,Mobile,2023-01-16,2023-01-19,899.99,1,0.00,179.99,North,USA,Boston,MA
+1003,C003,Michael Brown,P003,Desk Chair,Furniture,Office,2023-01-17,2023-01-20,299.99,2,0.10,44.99,North,USA,Chicago,IL
+1004,C004,Emily Davis,P004,Bluetooth Speaker,Electronics,Audio,2023-01-18,2023-01-21,149.99,1,0.00,29.99,North,USA,Seattle,WA
+1005,C005,David Wilson,P005,Office Desk,Furniture,Office,2023-01-19,2023-01-22,599.99,1,0.15,89.99,North,USA,Denver,CO
+1006,C006,Lisa Anderson,P006,Tablet,Electronics,Computers,2023-01-20,2023-01-23,499.99,1,0.00,99.99,South,USA,Atlanta,GA
+1007,C007,Robert Taylor,P007,Wireless Mouse,Electronics,Computers,2023-01-21,2023-01-24,49.99,3,0.05,7.49,South,USA,Miami,FL
+1008,C008,Jennifer Martinez,P008,Office Chair,Furniture,Office,2023-01-22,2023-01-25,199.99,1,0.00,39.99,South,USA,Dallas,TX
+1009,C009,Christopher Lee,P009,Headphones,Electronics,Audio,2023-01-23,2023-01-26,199.99,1,0.10,29.99,South,USA,Houston,TX
+1010,C010,Amanda Garcia,P010,Monitor Stand,Furniture,Office,2023-01-24,2023-01-27,89.99,2,0.00,17.99,South,USA,Orlando,FL
+1011,C011,James Rodriguez,P011,Gaming Laptop,Electronics,Computers,2023-01-25,2023-01-28,1899.99,1,0.05,284.99,West,USA,Los Angeles,CA
+1012,C012,Michelle White,P012,Bluetooth Earbuds,Electronics,Audio,2023-01-26,2023-01-29,129.99,2,0.00,25.99,West,USA,San Francisco,CA
+1013,C013,Daniel Thompson,P013,Ergonomic Chair,Furniture,Office,2023-01-27,2023-01-30,399.99,1,0.10,59.99,West,USA,San Diego,CA
+1014,C014,Jessica Moore,P014,Wireless Keyboard,Electronics,Computers,2023-01-28,2023-01-31,79.99,1,0.00,15.99,West,USA,Phoenix,AZ
+1015,C015,Kevin Martin,P015,Standing Desk,Furniture,Office,2023-01-29,2023-02-01,799.99,1,0.15,119.99,West,USA,Portland,OR
+1016,C001,John Smith,P016,External Hard Drive,Electronics,Computers,2023-02-01,2023-02-04,199.99,1,0.00,39.99,North,USA,New York,NY
+1017,C002,Sarah Johnson,P017,Phone Case,Electronics,Mobile,2023-02-02,2023-02-05,29.99,2,0.05,4.49,North,USA,Boston,MA
+1018,C003,Michael Brown,P018,File Cabinet,Furniture,Office,2023-02-03,2023-02-06,199.99,1,0.00,39.99,North,USA,Chicago,IL
+1019,C004,Emily Davis,P019,Portable Speaker,Electronics,Audio,2023-02-04,2023-02-07,89.99,1,0.10,13.49,North,USA,Seattle,WA
+1020,C005,David Wilson,P020,Computer Desk,Furniture,Office,2023-02-05,2023-02-08,449.99,1,0.00,89.99,North,USA,Denver,CO
+1021,C006,Lisa Anderson,P021,Ultrabook,Electronics,Computers,2023-02-06,2023-02-09,1599.99,1,0.05,239.99,South,USA,Atlanta,GA
+1022,C007,Robert Taylor,P022,Wireless Headset,Electronics,Audio,2023-02-07,2023-02-10,299.99,1,0.00,59.99,South,USA,Miami,FL
+1023,C008,Jennifer Martinez,P023,Bookshelf,Furniture,Office,2023-02-08,2023-02-11,299.99,1,0.10,44.99,South,USA,Dallas,TX
+1024,C009,Christopher Lee,P024,Smart Watch,Electronics,Mobile,2023-02-09,2023-02-12,399.99,1,0.00,79.99,South,USA,Houston,TX
+1025,C010,Amanda Garcia,P025,Monitor Arm,Furniture,Office,2023-02-10,2023-02-13,149.99,1,0.05,22.49,South,USA,Orlando,FL
+1026,C011,James Rodriguez,P026,Desktop Computer,Electronics,Computers,2023-02-11,2023-02-14,1299.99,1,0.10,194.99,West,USA,Los Angeles,CA
+1027,C012,Michelle White,P027,Bluetooth Speaker,Electronics,Audio,2023-02-12,2023-02-15,179.99,1,0.00,35.99,West,USA,San Francisco,CA
+1028,C013,Daniel Thompson,P028,Office Table,Furniture,Office,2023-02-13,2023-02-16,349.99,1,0.15,52.49,West,USA,San Diego,CA
+1029,C014,Jessica Moore,P029,Mechanical Keyboard,Electronics,Computers,2023-02-14,2023-02-17,159.99,1,0.00,31.99,West,USA,Phoenix,AZ
+1030,C015,Kevin Martin,P030,Storage Cabinet,Furniture,Office,2023-02-15,2023-02-18,249.99,1,0.10,37.49,West,USA,Portland,OR
+1031,C001,John Smith,P031,USB Drive,Electronics,Computers,2023-03-01,2023-03-04,39.99,2,0.00,7.99,North,USA,New York,NY
+1032,C002,Sarah Johnson,P032,Screen Protector,Electronics,Mobile,2023-03-02,2023-03-05,19.99,3,0.05,2.99,North,USA,Boston,MA
+1033,C003,Michael Brown,P033,Desk Lamp,Furniture,Office,2023-03-03,2023-03-06,89.99,1,0.00,17.99,North,USA,Chicago,IL
+1034,C004,Emily Davis,P034,Wireless Earbuds,Electronics,Audio,2023-03-04,2023-03-07,159.99,1,0.10,23.99,North,USA,Seattle,WA
+1035,C005,David Wilson,P035,Office Chair,Furniture,Office,2023-03-05,2023-03-08,249.99,1,0.00,49.99,North,USA,Denver,CO
+1036,C006,Lisa Anderson,P036,Convertible Laptop,Electronics,Computers,2023-03-06,2023-03-09,1799.99,1,0.05,269.99,South,USA,Atlanta,GA
+1037,C007,Robert Taylor,P037,Studio Headphones,Electronics,Audio,2023-03-07,2023-03-10,399.99,1,0.00,79.99,South,USA,Miami,FL
+1038,C008,Jennifer Martinez,P038,File Organizer,Furniture,Office,2023-03-08,2023-03-11,79.99,2,0.10,11.99,South,USA,Dallas,TX
+1039,C009,Christopher Lee,P039,Fitness Tracker,Electronics,Mobile,2023-03-09,2023-03-12,199.99,1,0.00,39.99,South,USA,Houston,TX
+1040,C010,Amanda Garcia,P040,Monitor Stand,Furniture,Office,2023-03-10,2023-03-13,119.99,1,0.05,17.99,South,USA,Orlando,FL
+1041,C011,James Rodriguez,P041,Gaming Desktop,Electronics,Computers,2023-03-11,2023-03-14,2499.99,1,0.10,374.99,West,USA,Los Angeles,CA
+1042,C012,Michelle White,P042,Portable Charger,Electronics,Mobile,2023-03-12,2023-03-15,69.99,1,0.00,13.99,West,USA,San Francisco,CA
+1043,C013,Daniel Thompson,P043,Office Sofa,Furniture,Office,2023-03-13,2023-03-16,899.99,1,0.15,134.99,West,USA,San Diego,CA
+1044,C014,Jessica Moore,P044,Wireless Mouse,Electronics,Computers,2023-03-14,2023-03-17,59.99,1,0.00,11.99,West,USA,Phoenix,AZ
+1045,C015,Kevin Martin,P045,Storage Boxes,Furniture,Office,2023-03-15,2023-03-18,49.99,4,0.10,7.49,West,USA,Portland,OR
+1046,C001,John Smith,P046,SSD Drive,Electronics,Computers,2023-04-01,2023-04-04,299.99,1,0.00,59.99,North,USA,New York,NY
+1047,C002,Sarah Johnson,P047,Phone Stand,Electronics,Mobile,2023-04-02,2023-04-05,39.99,1,0.05,5.99,North,USA,Boston,MA
+1048,C003,Michael Brown,P048,Desk Organizer,Furniture,Office,2023-04-03,2023-04-06,59.99,2,0.00,11.99,North,USA,Chicago,IL
+1049,C004,Emily Davis,P049,Bluetooth Speaker,Electronics,Audio,2023-04-04,2023-04-07,199.99,1,0.10,29.99,North,USA,Seattle,WA
+1050,C005,David Wilson,P050,Office Chair,Furniture,Office,2023-04-05,2023-04-08,299.99,1,0.00,59.99,North,USA,Denver,CO
